@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bbillah058-droid.github.io/bengali-literature-archive/sitemap.xml
+Sitemap: https://ameruniverse.github.io/bengali-literature-archive/sitemap.xml
